@@ -22,35 +22,49 @@
         .footer { margin-top: 60px; font-size: 0.9em; color: #777; border-top: 1px solid #ddd; padding-top: 20px; }
         a { color: #0056b3; text-decoration: none; }
         a:hover { text-decoration: underline; }
+        
+        /* Стили для страницы People */
+        .person-card { background: #f9f9f9; padding: 20px; border-radius: 8px; margin-top: 20px; }
+        .person-name { font-size: 1.2em; font-weight: 600; margin-bottom: 4px; }
+        .person-role { color: #555; font-size: 0.95em; margin-bottom: 15px; }
+        .contact-links { line-height: 2; }
+        .note { font-size: 0.9em; color: #666; margin-top: 20px; font-style: italic; }
     </style>
 </head>
 <body>
     <h1>Polymerase Research Group</h1>
-    <p class="subtitle">Independent Nonprofit Research Initiative<br>Quantitative Biosystems &amp; Astrophysics</p>
+    <p class="subtitle">Independent Research Initiative<br>Mathematical Modeling of Passive Media &amp; Complex Fluids</p>
     
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="people.html">People</a>
-    <a href="publications.html">Publications</a>
-    <a href="contact.html">Contact</a>
-</nav>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="people.html">People</a>
+        <a href="publications.html">Publications</a>
+        <a href="contact.html">Contact</a>
+    </nav>
 
     <h2>People</h2>
     
-    <p><strong>S. Velaris Korvin</strong><br>
-    Founder &amp; Lead Researcher</p>
+    <div class="person-card">
+        <div class="person-name">Svetlana (S. Velaris Korvin)</div>
+        <div class="person-role">Independent Researcher</div>
+        
+        <div class="contact-links">
+            ORCID: <a href="https://orcid.org/0009-0001-6747-9103" target="_blank">0009-0001-6747-9103</a><br>
+            Email: <a href="mailto:velaris@polymerase-research.ru">velaris@polymerase-research.ru</a><br>
+            GitHub: <a href="https://github.com/velaris-korvin" target="_blank">github.com/velaris-korvin</a><br>
+            Zenodo: <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Korvin%2C%20S.%20Velaris%22&l=list&p=1&s=10&sort=bestmatch" target="_blank">S. Velaris Korvin on Zenodo</a>
+        </div>
+    </div>
     
-    <p>
-        ORCID: <a href="https://orcid.org/0009-0001-6747-9103">0009-0001-6747-9103</a><br>
-        Email: <a href="mailto:velaris@polymerase-research.ru">velaris@polymerase-research.ru</a><br>
-        Zenodo: <a href="https://zenodo.org/">zenodo.org</a>
+    <p class="note">
+        Note on authorship: Svetlana is the founder of the initiative. She uses the pen name <strong>S. Velaris Korvin</strong> for publications and preprints (as registered in ORCID and Zenodo).
     </p>
-    
+
     <p>The Polymerase Research Group is a single-investigator initiative. All research is conducted independently.</p>
 
     <div class="footer">
-        &copy; 2026 Polymerase Research Group. Independent Nonprofit Research Initiative, Russia.
+        &copy; <script>document.write(new Date().getFullYear())</script> Polymerase Research Group. Independent Research Initiative.
     </div>
 </body>
 </html>
